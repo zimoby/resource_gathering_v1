@@ -51,6 +51,12 @@ module.exports = {
         project: ['./tsconfig.json'],
       },
     },
+    {
+      files: ['vite.config.ts'],
+      parserOptions: {
+        project: ['./tsconfig.node.json'],
+      },
+    },
   ],
   settings: {
     react: {
